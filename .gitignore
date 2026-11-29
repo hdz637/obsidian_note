@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Obsidian（保留基础配置，排除 UI 状态/插件/主题/回收站）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+.obsidian/themes/
+.obsidian/cache
+.trash/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 密钥/环境变量
+.env
+.env.*
+!.env.example
+*.pem
+*.key
