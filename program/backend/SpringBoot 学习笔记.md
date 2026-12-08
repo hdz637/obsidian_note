@@ -2110,6 +2110,7 @@ public class OperationLogAspect {
 | [[Web 开发基础 学习笔记]] | HTTP、Nginx、Docker、Maven |
 | [[消息队列 学习笔记]] | RabbitMQ、Kafka、可靠性 |
 | [[MyBatis 学习笔记]] | SQL 映射、动态 SQL、MyBatis-Plus |
+| [[Maven 与 Gradle 学习笔记]] | 构建工具、依赖管理、多模块、发布 |
 
 > [!success] 最后
 > Spring Boot 的核心就三件事：**Bean 的管理、自动配置、Web + 数据访问**。
